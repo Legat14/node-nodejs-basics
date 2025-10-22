@@ -1,3 +1,5 @@
 # Node.js basics
 
-## !!! Please don't submit Pull Requests to this repository !!!
+You can use following commands to run scripts:
+
+- Create file: `npm run fs:create` or `yarn fs:create`
