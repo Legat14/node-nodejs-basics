@@ -3,3 +3,4 @@
 You can use following commands to run scripts:
 
 - Create file: `npm run fs:create` or `yarn fs:create`
+- Copy folder: `npm run fs:copy` or `yarn fs:copy`
