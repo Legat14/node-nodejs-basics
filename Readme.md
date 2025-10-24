@@ -15,3 +15,7 @@ You can use following commands to run scripts:
 
 - Print env variables to the console (env.js): `npm run cli:env` or `yarn cli:env`
 - Print arguments to the console (args.js): `npm run cli:args` or `yarn cli:args`
+
+#### Modules:
+
+- Run refactored into ESM-modules file (esm.mjs): `npm run modules` or `yarn modules`
