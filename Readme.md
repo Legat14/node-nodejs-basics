@@ -19,3 +19,7 @@ You can use following commands to run scripts:
 #### Modules:
 
 - Run refactored into ESM-modules file (esm.mjs): `npm run modules` or `yarn modules`
+
+#### Hash:
+
+- Calculate and print hash to the console (hash.js): `npm run hash` or `yarn hash`
