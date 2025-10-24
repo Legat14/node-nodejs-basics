@@ -14,3 +14,4 @@ You can use following commands to run scripts:
 #### Command line interface:
 
 - Print env variables to the console (env.js): `npm run cli:env` or `yarn cli:env`
+- Print arguments to the console (args.js): `npm run cli:args` or `yarn cli:args`
