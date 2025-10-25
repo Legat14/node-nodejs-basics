@@ -27,3 +27,4 @@ You can use following commands to run scripts:
 #### Streams:
 
 - Read and print file stream (read.js): `npm run streams:read` or `yarn streams:read`
+- Write printed strings to file (write.js): `npm run streams:write` or `yarn streams:write`
