@@ -23,3 +23,7 @@ You can use following commands to run scripts:
 #### Hash:
 
 - Calculate and print hash to the console (calcHash.js): `npm run hash` or `yarn hash`
+
+#### Streams:
+
+- Read and print file stream (read.js): `npm run streams:read` or `yarn streams:read`
