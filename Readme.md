@@ -38,3 +38,7 @@ You can use following commands to run scripts:
 #### Worker Threads:
 
 - Create a number of workers and print the result of computations (main.js and worker.js): `npm run wt` or `yarn wt`
+
+#### Child Processes
+
+- Create child process (pc.js): `npm run cp` or `yarn cp`
