@@ -32,4 +32,5 @@ You can use following commands to run scripts:
 
 #### Zlib:
 
-- Compress file `npm run zip:compress` or `yarn zip:compress`
+- Compress file (compress.js): `npm run zip:compress` or `yarn zip:compress`
+- Decompress file (decompress.js): `npm run zip:decompress` or `yarn zip:decompress`
