@@ -34,3 +34,7 @@ You can use following commands to run scripts:
 
 - Compress file (compress.js): `npm run zip:compress` or `yarn zip:compress`
 - Decompress file (decompress.js): `npm run zip:decompress` or `yarn zip:decompress`
+
+#### Worker Threads:
+
+- Create a number of workers and print the result of computations (main.js and worker.js): `npm run wt` or `yarn wt`
