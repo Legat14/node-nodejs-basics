@@ -29,3 +29,7 @@ You can use following commands to run scripts:
 - Read and print file stream (read.js): `npm run streams:read` or `yarn streams:read`
 - Write printed strings to file (write.js): `npm run streams:write` or `yarn streams:write`
 - Read strings from console, reverse and write it to console (transform.js): `npm run streams:transform` or `yarn streams:transform`
+
+#### Zlib:
+
+- Compress file `npm run zip:compress` or `yarn zip:compress`
